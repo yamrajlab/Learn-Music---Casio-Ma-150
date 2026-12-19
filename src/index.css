@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  background-color: #f7f6f2;
+  color: #171614;
+  font-family: "DM Sans", system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: "Outfit", system-ui, sans-serif;
+}
+
+.font-mono {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom hairline scrollbars for keyboard overflow on small screens */
+.piano-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.piano-scroll::-webkit-scrollbar-track {
+  background: #efece5;
+  border-radius: 999px;
+}
+
+.piano-scroll::-webkit-scrollbar-thumb {
+  background: #c8c3b9;
+  border-radius: 999px;
+}
+
+.piano-scroll::-webkit-scrollbar-thumb:hover {
+  background: #a8a29e;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Keycraft",
+  "description": "Fast-track piano keyboard trainer tailored for the 49-key Casio MA-150 with live AUX audio pitch detection, YouTube song importing, guided lessons, and speed drills.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
